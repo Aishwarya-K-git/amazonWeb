@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - E-Commerce App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Developed by Aishwarya -->
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Logo">
+            </div>
+            <div class="location">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <span>Deliver to</span>
+                    <span>India</span>
+                </div>
+            </div>
+            <div class="search-bar">
+                <select id="search-category">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Books</option>
+                    <option>Home & Kitchen</option>
+                    <option>Fashion</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" id="search-input">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <div class="language">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="US Flag" width="20">
+                    <span>EN</span>
+                </div>
+                <div class="account">
+                    <span id="account-text">Hello, Sign in</span>
+                    <span id="account-subtext">Account & Lists</span>
+                </div>
+                <div class="returns">
+                    <span>Returns</span>
+                    <span>& Orders</span>
+                </div>
+                <div class="cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                    🛒
+                </div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">All</a></li>
+                <li><a href="#">Today's Deals</a></li>
+                <li><a href="#">Customer Service</a></li>
+                <li><a href="#">Registry</a></li>
+                <li><a href="#">Gift Cards</a></li>
+                <li><a href="#">Sell</a></li>
+                <li><a href="#">Amazon Basics</a></li>
+                <li><a href="#">New Releases</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Books</a></li>
+                <li><a href="#">Fashion</a></li>
+                <li><a href="#">Kindle</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2020/May/Hero/Fuji_TallHero_45M_v2_1x._CB432458380_.jpg" alt="Hero Banner">
+        </section>
+
+        <section class="deals">
+            <h2>Today's Deals</h2>
+            <div class="deal-grid">
+                <div class="deal-card">
+                    <img src="https://m.media-amazon.com/images/I/71rMQdmhYzL._AC_UY218_.jpg" alt="Deal 1">
+                    <p class="deal-percentage">Up to 30% off</p>
+                    <p class="deal-title">Wireless Earbuds</p>
+                    <p class="deal-price">$19.99</p>
+                </div>
+                <div class="deal-card">
+                    <img src="https://m.media-amazon.com/images/I/81a5KHEvO3L._AC_UY218_.jpg" alt="Deal 2">
+                    <p class="deal-percentage">Up to 25% off</p>
+                    <p class="deal-title">Smartphone Case</p>
+                    <p class="deal-price">$9.99</p>
+                </div>
+                <div class="deal-card">
+                    <img src="https://m.media-amazon.com/images/I/71cVOgvystL._AC_UY218_.jpg" alt="Deal 3">
+                    <p class="deal-percentage">Up to 40% off</p>
+                    <p class="deal-title">Bluetooth Speaker</p>
+                    <p class="deal-price">$29.99</p>
+                </div>
+                <div class="deal-card">
+                    <img src="https://m.media-amazon.com/images/I/81fAo6h52fL._AC_UY218_.jpg" alt="Deal 4">
+                    <p class="deal-percentage">Up to 20% off</p>
+                    <p class="deal-title">USB Cable</p>
+                    <p class="deal-price">$4.99</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2019/February/Dashboard/computer120x._SY85_.jpg" alt="Computers">
+                    <p>Computers</p>
+                </div>
+                <div class="category-card">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2019/February/Dashboard/video_games120x._SY85_.jpg" alt="Video Games">
+                    <p>Video Games</p>
+                </div>
+                <div class="category-card">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2019/February/Dashboard/baby120x._SY85_.jpg" alt="Baby">
+                    <p>Baby</p>
+                </div>
+                <div class="category-card">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2019/February/Dashboard/toys120x._SY85_.jpg" alt="Toys & Games">
+                    <p>Toys & Games</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products">
+            <div class="product-header">
+                <h2>Recommended for you</h2>
+                <div class="filters">
+                    <select id="price-filter">
+                        <option value="all">All Prices</option>
+                        <option value="under-50">Under $50</option>
+                        <option value="50-100">$50 - $100</option>
+                        <option value="over-100">Over $100</option>
+                    </select>
+                    <select id="rating-filter">
+                        <option value="all">All Ratings</option>
+                        <option value="4-plus">4+ Stars</option>
+                        <option value="3-plus">3+ Stars</option>
+                    </select>
+                </div>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <div class="product-card" data-price="249" data-rating="4" data-id="1">
+                    <div class="wishlist-btn" data-product="1">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/71rMQdmhYzL._AC_UY218_.jpg" alt="Product 1">
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span>(1,234)</span>
+                    </div>
+                    <h3>Apple AirPods Pro</h3>
+                    <p class="price">$249.00</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart" data-product="1">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="799" data-rating="4" data-id="2">
+                    <div class="wishlist-btn" data-product="2">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/81a5KHEvO3L._AC_UY218_.jpg" alt="Product 2">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span>(567)</span>
+                    </div>
+                    <h3>Samsung Galaxy S21</h3>
+                    <p class="price">$799.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="349" data-rating="3">
+                    <div class="wishlist-btn" data-product="3">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/71cVOgvystL._AC_UY218_.jpg" alt="Product 3">
+                    <div class="rating">
+                        <span class="stars">★★★☆☆</span>
+                        <span>(890)</span>
+                    </div>
+                    <h3>Sony WH-1000XM4 Headphones</h3>
+                    <p class="price">$349.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="129" data-rating="4">
+                    <div class="wishlist-btn" data-product="4">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/81fAo6h52fL._AC_UY218_.jpg" alt="Product 4">
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span>(1,001)</span>
+                    </div>
+                    <h3>Kindle Paperwhite</h3>
+                    <p class="price">$129.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="299" data-rating="5">
+                    <div class="wishlist-btn" data-product="5">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/71E+oh38ZqL._AC_UY218_.jpg" alt="Product 5">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span>(2,345)</span>
+                    </div>
+                    <h3>Nintendo Switch</h3>
+                    <p class="price">$299.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="999" data-rating="3">
+                    <div class="wishlist-btn" data-product="6">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/81O%2BGNdkzKL._AC_UY218_.jpg" alt="Product 6">
+                    <div class="rating">
+                        <span class="stars">★★★☆☆</span>
+                        <span>(456)</span>
+                    </div>
+                    <h3>Dell XPS 13 Laptop</h3>
+                    <p class="price">$999.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="79" data-rating="4">
+                    <div class="wishlist-btn" data-product="7">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/71yBgkgiXIL._AC_UY218_.jpg" alt="Product 7">
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span>(789)</span>
+                    </div>
+                    <h3>Instant Pot Duo</h3>
+                    <p class="price">$79.99</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+                <div class="product-card" data-price="149" data-rating="5">
+                    <div class="wishlist-btn" data-product="8">🤍</div>
+                    <img src="https://m.media-amazon.com/images/I/81f8fIFwTIL._AC_UY218_.jpg" alt="Product 8">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span>(1,112)</span>
+                    </div>
+                    <h3>Fitbit Charge 5</h3>
+                    <p class="price">$149.95</p>
+                    <p class="prime">Prime 🚚</p>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Get to Know Us</h4>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Amazon</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Amazon Devices</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Make Money with Us</h4>
+                <ul>
+                    <li><a href="#">Sell products on Amazon</a></li>
+                    <li><a href="#">Sell on Amazon Business</a></li>
+                    <li><a href="#">Sell apps on Amazon</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Amazon Payment Products</h4>
+                <ul>
+                    <li><a href="#">Amazon Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">Amazon Currency Converter</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Let Us Help You</h4>
+                <ul>
+                    <li><a href="#">Amazon and COVID-19</a></li>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Manage Your Content and Devices</a></li>
+                    <li><a href="#">Amazon Assistant</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 1996-2023, Amazon.com, Inc. or its affiliates. Developed by Aishwarya.</p>
+        </div>
+    </footer>
+
+    <!-- Login/Signup Modal -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="login-form">
+                <h2>Sign In</h2>
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <button id="login-btn">Sign In</button>
+                <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+            </div>
+            <div id="signup-form" style="display: none;">
+                <h2>Sign Up</h2>
+                <input type="text" id="signup-name" placeholder="Full Name" required>
+                <input type="email" id="signup-email" placeholder="Email" required>
+                <input type="password" id="signup-password" placeholder="Password" required>
+                <input type="password" id="signup-confirm-password" placeholder="Confirm Password" required>
+                <button id="signup-btn">Sign Up</button>
+                <p>Already have an account? <a href="#" id="show-login">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content product-details">
+            <span class="close">&times;</span>
+            <div class="product-detail-content">
+                <img id="product-detail-img" src="" alt="Product">
+                <div class="product-info">
+                    <h2 id="product-detail-title"></h2>
+                    <div class="rating" id="product-detail-rating"></div>
+                    <p class="price" id="product-detail-price"></p>
+                    <p id="product-detail-description"></p>
+                    <button id="add-to-cart-detail">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-content">
+            <span class="close">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: $<span id="cart-total">0.00</span></p>
+                <button id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
